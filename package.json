@@ -1,0 +1,29 @@
+{
+  "name": "20261209",
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "test": "node --test src/lib/*.test.ts",
+    "test:smoke": "playwright test",
+    "test:docker": "./scripts/playwright-docker.sh npm run test:smoke"
+  },
+  "dependencies": {
+    "astro": "^6.1.5",
+    "smplr": "1.2.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^24.12.2",
+    "playwright": "^1.61.1",
+    "typescript": "^5.9.3"
+  }
+}
